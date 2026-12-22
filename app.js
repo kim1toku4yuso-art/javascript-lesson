@@ -12,9 +12,9 @@ console.log(greet);
 
 
 //Q2
-let languages = ['JavaScript' , 'PHP' , 'Ruby' , 'Python' , 'Go'];
+const languages = ['JavaScript' , 'PHP' , 'Ruby' , 'Python' , 'Go'];
 
-console.log('私の好きな言語は' + languages[0] + 'です。' + '次は' + languages[3] + 'を勉強してみたいです。');
+console.log(`私の好きな言語は${languages[0]}です。次は${languages[3]}を勉強してみたいです。`);
 
 
 
@@ -173,7 +173,7 @@ console.log('5を3で割った余りは' + result + 'です。')
 
 
 //Q10
-変数Xのスコープの外側から参照しようとしているため
+//変数Xのスコープの外側から参照しようとしているため
 
 
 
@@ -181,13 +181,14 @@ console.log('5を3で割った余りは' + result + 'です。')
 ////////応用問題/////////
 
 //Q1
-let floor = Math.floor(4.12);
-console.log('floor => ', floor);
+const randomNum = Math.floor(Math.random() * 10);
+console.log(randomNum);
+
 
 //Q2-1
 setTimeout(function() {
   console.log('Hello World!');
-}, 3000);
+}, 3000); //1000ミリ秒
 
 //Q2-2
 function printName(firstName, formatter) {
@@ -212,7 +213,7 @@ if (0 === num) {
 
 //Q4
 let numbers = [];
-for (let i = 0; i < 100; i++) {
+for (let i = 0; i < 100; i++) { //一致する限り、繰り返し処理を続ける
   numbers.push(i);
 }
 console.log(numbers);
@@ -220,7 +221,7 @@ console.log(numbers);
 //Q5
 let mixed = [4, '2', 5, '8', '9', 0, 1];
 for (let i = 0; i < mixed.length; i++) { //配列の要素を;一つずつ取り出す
-  if (typeof mixed[i] === 'number') { //数値かどうか
+  if (typeof mixed[i] === 'number') { //数値かどうか //tipeof 変数の型を調べたい
     if (mixed[i] % 2 === 0) { //numberの場合、偶数か
       console.log('even');
     } else {
