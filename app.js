@@ -2,25 +2,6 @@ alert('Hello World!');
 console.log('Hello World!');
 
 //Q1
-<<<<<<< Updated upstream
-let nickname = 'ニックネームはゆな';
-let age = 26;
-let greet = '私の' + nickname + 'です。' + '年齢は' + age + '歳です。';
-console.log(greet);
-
-//Q2
-let languages = ['JavaScript' , 'PHP' , 'Ruby' , 'Python' , 'Go'];
-
-console.log('languages[0] => ', languages[0]);
-console.log('languages[1] => ', languages[1]);
-console.log('languages[2] => ', languages[2]);
-console.log('languages[3] => ', languages[3]);
-console.log('languages[4] => ', languages[4]);
-console.log('languages.length =>' , languages.length);
-
-greet = '私の好きな言語は' + languages[0] + 'です。' + '次は' + languages[3] + 'を勉強してみたいです。';
-console.log(greet);
-=======
 let nickname = 'ゆな';
 let age = 26;
 let greet = '私のニックネームは' + nickname + 'です。' + '年齢は' + age + '歳です。';
@@ -37,7 +18,6 @@ console.log('私の好きな言語は' + languages[0] + 'です。' + '次は' +
 
 
 
->>>>>>> Stashed changes
 
 //Q3
 let user = {
@@ -48,15 +28,11 @@ let user = {
 };
 console.log(user.age);
 
-<<<<<<< Updated upstream
-//Q4
-=======
 
 
 
 //Q4
 
->>>>>>> Stashed changes
 let playerList = [
   {
     name: 'John',
@@ -75,26 +51,12 @@ let playerList = [
   },
 ];
 
-<<<<<<< Updated upstream
-let favorites = ['Card Game' , 'Basket Ball' , 'Programming' , 'Tinder' , 'The Legend of Zelda' , 'Football' , 'Smash Bros.'];
-
-console.log('favorites[0] => ', favorites[0]);
-console.log('favorites[1] => ', favorites[1]);
-console.log('favorites[2] => ', favorites[2]);
-console.log('favorites[3] => ', favorites[3]);
-console.log('favorites[4] => ', favorites[4]);
-console.log('favorites[5] => ', favorites[5]);
-console.log('favorites[6] => ', favorites[6]);
-console.log('favorites.length =>' , favorites.length);
-console.log(favorites[4]);
-=======
 console.log(playerList[1].favorites[1]);
 
 
 
 
 
->>>>>>> Stashed changes
 
 //Q5
 let num1 = 26;
@@ -103,21 +65,6 @@ let num3 = 22;
 
 console.log((num1 + num2 + num3) / 3);
 
-<<<<<<< Updated upstream
-//Q6
-//1
-function sayHello() { //sayHelloという名前の関数
-  return 'Hello'; 
-
-}
-console.log(sayHello());
-//2
-const sayWorld = function() {
-  return 'World';
-
-}
-console.log(sayWorld());
-=======
 
 
 
@@ -145,7 +92,6 @@ sayWorld();
 
 
 
->>>>>>> Stashed changes
 
 //Q7
 //let user = {
@@ -156,10 +102,6 @@ sayWorld();
 //};
 //console.log(user.age);
 
-<<<<<<< Updated upstream
-=======
-
->>>>>>> Stashed changes
 //1
 user.birthday = '2000-09-27';  //新しいプロパティを追加
 console.log(user);
@@ -171,17 +113,6 @@ function sayHello() {
 
 sayHello();
 
-<<<<<<< Updated upstream
-//Q8
-//1
-let calc = {
-  add(x, y) {
-    console.log(x + y);
-  },
-};
-
-calc.add(2, 5);
-=======
 
 
 //Q8
@@ -197,7 +128,6 @@ let calc = {  //空のオブジェクトcalc
 calc.add(2, 5); //addという関数に2と5を渡す
 
 
->>>>>>> Stashed changes
 
 //2
 calc = {
@@ -209,68 +139,45 @@ calc = {
 
 calc. subtract(20, 10);
 
-<<<<<<< Updated upstream
-//3
-calc = {
-  multiply(x, y) {
-    console.log(x * y);
-=======
 
 //3
 calc = {
   multiply(x, y) { //マルチプライ
     console.log(x * y); //アスタリスク console.logでxとyをかけた結果をコンソールに出力する
->>>>>>> Stashed changes
   },
 };
 
 calc.multiply(7, 7);
 
-<<<<<<< Updated upstream
-//4
-calc = {
-  divide(x, y) {
-=======
 
 //4
 calc = {
   divide(x, y) { //ディバイド
->>>>>>> Stashed changes
     console.log(x / y);
   },
 };
 
 calc.divide(25, 5);
 
-<<<<<<< Updated upstream
-//Q9
-function remainder(x, y) {
-=======
 
 
 
 
 //Q9
 function remainder(x, y) { //剰余
->>>>>>> Stashed changes
   return x % y;
 }
 const result = remainder(5, 3);
 
 console.log('5を3で割った余りは' + result + 'です。')
 
-<<<<<<< Updated upstream
 
 //Q10
 変数Xのスコープの外側から参照しようとしているため
-=======
-
-
-<<<<<<< Updated upstream
 
 
 
-=======
+
 ////////応用問題/////////
 
 //Q1
@@ -323,4 +230,4 @@ for (let i = 0; i < mixed.length; i++) { //配列の要素を;一つずつ取り
     console.log('not number'); //number以外の場合
   }
 }
->>>>>>> Stashed changes
+
