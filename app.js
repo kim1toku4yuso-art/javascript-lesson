@@ -260,15 +260,10 @@ const result = remainder(5, 3);
 console.log('5を3で割った余りは' + result + 'です。')
 
 <<<<<<< Updated upstream
+
 //Q10
 変数Xのスコープの外側から参照しようとしているため
 =======
-
-//Q10
->>>>>>> Stashed changes
-
-
-
 
 
 <<<<<<< Updated upstream
